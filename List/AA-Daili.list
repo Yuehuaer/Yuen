@@ -14,24 +14,7 @@
 
 # ================================== 常用域名 ========================================================
 
-DOMAIN,qb.yuehua.site
-DOMAIN,tr.yuehua.site
-DOMAIN,mp.yuehua.site
-DOMAIN,ts.yuehua.site
-DOMAIN,e.yuehua.site
-DOMAIN,lucky.yuehua.site
-DOMAIN,f.yuehua.site
-DOMAIN,av.yuehua.site
-DOMAIN,is.yuehua.site
-DOMAIN,a.yuehua.site
-DOMAIN,g.yuehua.site
-DOMAIN,gx.yuehua.site
-DOMAIN,al.yuehua.site
-DOMAIN,msgo.yuehua.site
-DOMAIN,op.yuehua.site
-DOMAIN,ya.yuehua.site
-DOMAIN,amm.yuehua.site
-DOMAIN,mh.yuehua.site
+
 DOMAIN,img-tgbed.pages.dev
 DOMAIN-SUFFIX,img-tgbed.pages.dev
 DOMAIN,img.229830.xyz
@@ -39,6 +22,8 @@ DOMAIN,bark.229830.xyz
 DOMAIN,hub.229830.xyz
 DOMAIN,hou.229830.xyz
 DOMAIN,3x.229830.xyz
+DOMAIN,3axu.229830.xyz
+DOMAIN,3xu.229830.xyz
 
 # bytmuse
 DOMAIN-SUFFIX,c0.jdbstatic.com
