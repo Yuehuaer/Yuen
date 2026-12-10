@@ -1,151 +1,105 @@
-# ===================================================================================================
-#  🌐 强制代理列表 - 个人收集 (Global Proxy Rules)
-# ===================================================================================================
-#  源地址   : https://raw.githubusercontent.com/Yuehuaer/Yuen/refs/heads/main/List/AA-Daili.list
-#
-#  [ Git 加速订阅链接 ]
-#  [>] 加速镜像 01: https://gh-proxy.com/https://raw.githubusercontent.com/Yuehuaer/Yuen/refs/heads/main/List/AA-Daili.list
-#  [>] 加速镜像 02: https://gh.catmak.name/https://raw.githubusercontent.com/Yuehuaer/Yuen/refs/heads/main/List/AA-Daili.list
-# ===================================================================================================
-#
-#  更新日期 : 2026-08-12
-# ===================================================================================================
+# 强制代理列表 - 个人收集
+# 源地址: https://raw.githubusercontent.com/Yuehuaer/Yuen/refs/heads/main/List/AA-Daili.list
+# 加速镜像: https://gh-proxy.com/https://raw.githubusercontent.com/Yuehuaer/Yuen/refs/heads/main/List/AA-Daili.list
+# 更新日期: 2026-12-10
 
-
-# ================================== 常用域名 ========================================================
-
-
-DOMAIN,img-tgbed.pages.dev
+# 自有服务
+DOMAIN,3axu.229830.xyz
+DOMAIN,3x.229830.xyz
+DOMAIN,bark.229830.xyz
+DOMAIN,bark.kechox.xyz
+DOMAIN-SUFFIX,bark.yuehuakq.workers.dev
+DOMAIN,hou.229830.xyz
+DOMAIN,hou.kechox.xyz
+DOMAIN,hub.229830.xyz
+DOMAIN,hub.kechox.xyz
 DOMAIN-SUFFIX,img-tgbed.pages.dev
 DOMAIN,img.229830.xyz
 DOMAIN,img.kechox.xyz
-DOMAIN,bark.229830.xyz
-DOMAIN,bark.kechox.xyz
-DOMAIN,hub.229830.xyz
-DOMAIN,hub.kechox.xyz
-DOMAIN,hou.229830.xyz
-DOMAIN,hou.kechox.xyz
-DOMAIN,3x.229830.xyz
-DOMAIN,3axu.229830.xyz
 
-# muse ----------------
-DOMAIN-SUFFIX,meta.com
+# Muse / Meta
+DOMAIN-SUFFIX,atmeta.com
+DOMAIN-SUFFIX,llama.com
 DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,meta.com
+DOMAIN-SUFFIX,metaaiusercontent.com
 DOMAIN-SUFFIX,metaaivm.com
 DOMAIN-SUFFIX,muse.ai
-DOMAIN-SUFFIX,llama.com
-DOMAIN-SUFFIX,metaaiusercontent.com
-DOMAIN-SUFFIX,atmeta.com
 
-# bytmuse -------------
-DOMAIN,avbase.net
-
-# one
-DOMAIN-SUFFIX,tp1201jm.hj2061.com
+# ONE
 DOMAIN-SUFFIX,api.einhn4.com
+DOMAIN-SUFFIX,tp1201jm.hj2061.com
 
-DOMAIN,sting.deng.lat
-DOMAIN,kelee.one
-DOMAIN,xiuren.com
-DOMAIN,pixiv.net
+# 常用网站
+DOMAIN,console.lyrebirdemby.com
 DOMAIN,gateway.icloud.com.cn
-# 脚本 
+DOMAIN,kelee.one
+DOMAIN-SUFFIX,linux.do
+DOMAIN-SUFFIX,minepi.com
+DOMAIN,pixiv.net
+DOMAIN-SUFFIX,qichiyu.com
+DOMAIN,sting.deng.lat
+DOMAIN-SUFFIX,tgbot.lyrebirdemby.com
 
-DOMAIN-SUFFIX,4khd.com
-DOMAIN-SUFFIX,helloimg.com
+# 开发与工具
 DOMAIN-SUFFIX,docker.com
-DOMAIN-SUFFIX,wzrqxio.com
-DOMAIN-SUFFIX,16k.club
-DOMAIN-SUFFIX,1st.moe
-DOMAIN-SUFFIX,fulitu.cc
-DOMAIN-SUFFIX,wsrv.nl
-DOMAIN-SUFFIX,hentaiclub.net
-DOMAIN-SUFFIX,jk.rs
-DOMAIN-SUFFIX,lolicon.app
-DOMAIN-SUFFIX,lsp.pw
-DOMAIN-SUFFIX,misskon.com
-DOMAIN-SUFFIX,wp.com
-DOMAIN-SUFFIX,nekos.best
-DOMAIN-SUFFIX,qhsou.com
-DOMAIN-SUFFIX,javday.app
-DOMAIN-SUFFIX,lolimi.cn
-DOMAIN-SUFFIX,onexiaolaji.cn
-DOMAIN-SUFFIX,xxapi.cn
-DOMAIN-SUFFIX,youfreex.com
-DOMAIN-SUFFIX,tuzac.com
-DOMAIN-SUFFIX,kkc3.com
-DOMAIN-SUFFIX,876512.xyz
-DOMAIN-SUFFIX,waifu.im
-DOMAIN-SUFFIX,3650000.xyz
-
-DOMAIN-SUFFIX,mushroomtrack.com
-DOMAIN-SUFFIX,missav.media
-DOMAIN-SUFFIX,missav.ws
-DOMAIN-SUFFIX,missav.fans
-DOMAIN-SUFFIX,mrstcdn.store
-DOMAIN-SUFFIX,pornhub.com
-DOMAIN-SUFFIX,phncdn.com
-DOMAIN-SUFFIX,workers.dev
 DOMAIN-SUFFIX,github.com
 DOMAIN-SUFFIX,githubusercontent.com
+DOMAIN-SUFFIX,helloimg.com
+DOMAIN-SUFFIX,jk.rs
+DOMAIN-SUFFIX,workers.dev
+DOMAIN-SUFFIX,wp.com
 DOMAIN-SUFFIX,wsrv.nl
+DOMAIN-SUFFIX,xxapi.cn
+
+# 脚本与接口
+DOMAIN-SUFFIX,16k.club
+DOMAIN-SUFFIX,1st.moe
+DOMAIN-SUFFIX,3650000.xyz
+DOMAIN-SUFFIX,876512.xyz
+DOMAIN-SUFFIX,kkc3.com
+DOMAIN-SUFFIX,lsp.pw
+DOMAIN-SUFFIX,mushroomtrack.com
+DOMAIN-SUFFIX,onexiaolaji.cn
+DOMAIN-SUFFIX,qhsou.com
+DOMAIN-SUFFIX,tuzac.com
+DOMAIN-SUFFIX,wzrqxio.com
+DOMAIN-SUFFIX,youfreex.com
+
+# 图片与媒体
+DOMAIN-SUFFIX,lolicon.app
+DOMAIN-SUFFIX,lolimi.cn
+DOMAIN-SUFFIX,nekos.best
+DOMAIN-SUFFIX,waifu.im
+
+# 影视娱乐
+DOMAIN-SUFFIX,4khd.com
+DOMAIN-SUFFIX,ahcdn.com
+DOMAIN,avbase.net
 DOMAIN-SUFFIX,eporner.com
+DOMAIN-SUFFIX,fpvcdn.com
+DOMAIN-SUFFIX,fulitu.cc
+DOMAIN-SUFFIX,hentaiclub.net
+DOMAIN-SUFFIX,javday.app
+DOMAIN-SUFFIX,missav.fans
+DOMAIN-SUFFIX,missav.media
+DOMAIN-SUFFIX,missav.ws
+DOMAIN-SUFFIX,misskon.com
+DOMAIN-SUFFIX,mrstcdn.store
+DOMAIN-SUFFIX,phncdn.com
+DOMAIN-SUFFIX,pornhub.com
 DOMAIN-SUFFIX,sb-cd.com
-DOMAIN-SUFFIX,xvideos.com
-DOMAIN-SUFFIX,xvideos-cdn.com
+DOMAIN-SUFFIX,wowxxx.to
 DOMAIN-SUFFIX,xhamster.com
 DOMAIN-SUFFIX,xhcdn.com
-DOMAIN-SUFFIX,ahcdn.com
-DOMAIN-SUFFIX,wowxxx.to
-DOMAIN-SUFFIX,fpvcdn.com
+DOMAIN,xiuren.com
+DOMAIN-SUFFIX,xvideos-cdn.com
+DOMAIN-SUFFIX,xvideos.com
 
-
-
-
-
-
-
-
-
-
-
-
-# ================================== 常用网站 ========================================================
-
-# linux.do
-DOMAIN-SUFFIX,linux.do
-
-# 青鸟bot验证
-DOMAIN-SUFFIX,tgbot.lyrebirdemby.com
-DOMAIN,console.lyrebirdemby.com
-
-# cf bark通知
-DOMAIN-SUFFIX,bark.yuehuakq.workers.dev
-
-# buondua
-
-#七尺宇
-DOMAIN-SUFFIX,qichiyu.com
-
-# Pi
-DOMAIN-SUFFIX,minepi.com
-
-# ================================== PT网站 ========================================================
-
-
-# 观众
-DOMAIN-SUFFIX,audiences.me
-
-# rousi
-DOMAIN-SUFFIX,rousi.pro
-
-# 我堡
-DOMAIN-SUFFIX,ourbits.club
-DOMAIN,ourbits.club
-
-# 馒头
+# PT 站点
 DOMAIN,api.m-team.cc
-DOMAIN,kp.m-team.cc
 DOMAIN,api.m-team.io
-
-#-------------------------------------------------------------------------------------------------------------------------------------------------------------#
+DOMAIN-SUFFIX,audiences.me
+DOMAIN,kp.m-team.cc
+DOMAIN-SUFFIX,ourbits.club
+DOMAIN-SUFFIX,rousi.pro
