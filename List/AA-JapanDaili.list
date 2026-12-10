@@ -1,68 +1,14 @@
-# ===================================================================================================
-#  🇯🇵 日本代理分流 (Japan Proxy Rules)
-# ===================================================================================================
-#  源地址   : https://raw.githubusercontent.com/Yuehuaer/Yuen/refs/heads/main/List/AA-JapanDaili.list
-#
-#  [ Git 加速订阅链接 ]
-#  [>] 加速镜像 01: https://gh-proxy.com/https://raw.githubusercontent.com/Yuehuaer/Yuen/refs/heads/main/List/AA-JapanDaili.list
-#  [>] 加速镜像 02: https://gh.catmak.name/https://raw.githubusercontent.com/Yuehuaer/Yuen/refs/heads/main/List/AA-JapanDaili.list
-# ===================================================================================================
-#
-#  更新日期 : 2026-08-12
-# ===================================================================================================
+# 日本代理分流
+# 源地址: https://raw.githubusercontent.com/Yuehuaer/Yuen/refs/heads/main/List/AA-JapanDaili.list
+# 加速镜像: https://gh-proxy.com/https://raw.githubusercontent.com/Yuehuaer/Yuen/refs/heads/main/List/AA-JapanDaili.list
+# 更新日期: 2026-12-10
 
-
-DOMAIN,api.pingmeapp.net
-
-#爱壹帆
-DOMAIN-SUFFIX,m10.iyf.tv
-
-# DMM-18
-DOMAIN-SUFFIX,pics.dmm.co.jp
-DOMAIN-SUFFIX,image.mgstage.com
-DOMAIN-SUFFIX,akabeesoft2.com
-DOMAIN-SUFFIX,akabeesoft3.com
-DOMAIN-SUFFIX,akatsukiworks.com
-DOMAIN-SUFFIX,alicesoft.com
-DOMAIN-SUFFIX,api-p.videomarket.jp
-DOMAIN-SUFFIX,cosmiccute.com
-DOMAIN-SUFFIX,ddo.jp
-DOMAIN-SUFFIX,dmm-extension.com
-DOMAIN-SUFFIX,dmm.co.jp
-DOMAIN-SUFFIX,special.dmm.co.jp
-DOMAIN-SUFFIX,dmm.com
-DOMAIN-SUFFIX,dmm.hk
-DOMAIN-SUFFIX,dmmapis.com
-DOMAIN-SUFFIX,dmmrex.com
-DOMAIN-SUFFIX,hibiki-site.com
-DOMAIN-SUFFIX,minori.ph
-DOMAIN-SUFFIX,navismithapis-cdn.com
-DOMAIN-SUFFIX,tenco.cc
-DOMAIN-KEYWORD,mgstage.com
-DOMAIN-SUFFIX,wheel-soft.com
-IP-CIDR,125.6.189.7/32,no-resolve
-IP-CIDR,203.104.209.7/32,no-resolve
+# 日本域名
 DOMAIN-SUFFIX,.jp
-DOMAIN-SUFFIX,1pondo.tv
-DOMAIN-SUFFIX,avbase.net
-DOMAIN-SUFFIX,caribbeancom.com
-DOMAIN-SUFFIX,aventertainments.com
-DOMAIN-SUFFIX,caribbeancompr.com
-DOMAIN-SUFFIX,fc2.com
-DOMAIN-SUFFIX,heydouga.com
-DOMAIN-SUFFIX,jav321.com
-DOMAIN-SUFFIX,javfree.me
-DOMAIN-SUFFIX,javbus.com
-DOMAIN-SUFFIX,tokyo-hot.com
-DOMAIN-SUFFIX,theporndb.net
-DOMAIN-SUFFIX,javten.com
-DOMAIN-SUFFIX,javlibrary.com
+DOMAIN-SUFFIX,ddo.jp
 
-DOMAIN-SUFFIX,javtrailers.com
-DOMAIN-SUFFIX,mgstage.com
-
-# Amazon-18
-DOMAIN-SUFFIX,a2z.com
+# Amazon / AWS
+DOMAIN-KEYWORD,avoddashs
 DOMAIN-SUFFIX,aboutamazon.cn
 DOMAIN-SUFFIX,aboutamazon.co.uk
 DOMAIN-SUFFIX,aboutamazon.com
@@ -75,15 +21,12 @@ DOMAIN-SUFFIX,aboutamazon.in
 DOMAIN-SUFFIX,aboutamazon.it
 DOMAIN-SUFFIX,aboutamazon.jp
 DOMAIN-SUFFIX,aboutamazon.pl
-DOMAIN-SUFFIX,acmvalidations.com
 DOMAIN-SUFFIX,acmvalidationsaws.com
-DOMAIN-SUFFIX,aesworkshops.com
 DOMAIN-SUFFIX,aiv-cdn.net
 DOMAIN-SUFFIX,aiv-delivery.net
 DOMAIN-SUFFIX,alexa.com
 DOMAIN-SUFFIX,alexafund.cn
 DOMAIN-SUFFIX,alexafund.com.cn
-DOMAIN-SUFFIX,amaaozn.com
 DOMAIN-SUFFIX,amazon
 DOMAIN-SUFFIX,amazon-adsystem.com
 DOMAIN-SUFFIX,amazon-fashions.com
@@ -162,6 +105,7 @@ DOMAIN-SUFFIX,amzn.asia
 DOMAIN-SUFFIX,amzn.com
 DOMAIN-SUFFIX,amzn.to
 DOMAIN-SUFFIX,amznl.com
+DOMAIN-SUFFIX,api-p.videomarket.jp
 DOMAIN-SUFFIX,assoc-amazon.cn
 DOMAIN-SUFFIX,associates-amazon.com
 DOMAIN-SUFFIX,audible.com
@@ -185,13 +129,11 @@ DOMAIN-SUFFIX,awsthinkbox.com
 DOMAIN-SUFFIX,awstrack.me
 DOMAIN-SUFFIX,awstrust.com
 DOMAIN-SUFFIX,boxofficemojo.com
-DOMAIN-SUFFIX,cdkworkshop.com
 DOMAIN-SUFFIX,cloudfront.net
 DOMAIN-SUFFIX,completion.amazon.com
 DOMAIN-SUFFIX,containersonaws.com
 DOMAIN-SUFFIX,createspace.com
 DOMAIN-SUFFIX,elasticbeanstalk.com
-DOMAIN-SUFFIX,gameon-masters.com
 DOMAIN-SUFFIX,gdansk-amazon.com
 DOMAIN-SUFFIX,images-amazon.com
 DOMAIN-SUFFIX,imdb
@@ -221,42 +163,97 @@ DOMAIN-SUFFIX,llnwd.net
 DOMAIN-SUFFIX,m.media-amazon.com
 DOMAIN-SUFFIX,media-amazon.com
 DOMAIN-SUFFIX,media-imdb.com
+DOMAIN-SUFFIX,navismithapis-cdn.com
 DOMAIN-SUFFIX,prime-video.com
-DOMAIN-SUFFIX,primeday.cn
-DOMAIN-SUFFIX,primeday.com.cn
-DOMAIN-SUFFIX,primeday.info
 DOMAIN-SUFFIX,primevideo.cc
 DOMAIN-SUFFIX,primevideo.com
 DOMAIN-SUFFIX,primevideo.info
 DOMAIN-SUFFIX,primevideo.org
 DOMAIN-SUFFIX,primevideo.tv
 DOMAIN-SUFFIX,pv-cdn.net
-DOMAIN-SUFFIX,seattlespheres.com
 DOMAIN-SUFFIX,siege-amazon.com
 DOMAIN-SUFFIX,ssl-images-amazon.com
 DOMAIN-SUFFIX,thinkboxsoftware.com
 DOMAIN-SUFFIX,ueberamazon.de
-DOMAIN-SUFFIX,wfm.com
-DOMAIN-SUFFIX,wholecitiesfoundation.org
 DOMAIN-SUFFIX,wholefoods.com
 DOMAIN-SUFFIX,wholefoodsmarket.co.uk
 DOMAIN-SUFFIX,wholefoodsmarket.com
-DOMAIN-SUFFIX,wholekidsfoundation.org
-DOMAIN-SUFFIX,wholeplanetfoundation.org
-DOMAIN-SUFFIX,xn--cckwcxetd
-DOMAIN-SUFFIX,xn--jlq480n2rg
 DOMAIN-SUFFIX,yamaxun
 DOMAIN-SUFFIX,yamaxun.cn
 DOMAIN-SUFFIX,yamaxun.com
 DOMAIN-SUFFIX,z.cn
 DOMAIN-SUFFIX,zappos
-DOMAIN-KEYWORD,avoddashs
+
+# DMM
+DOMAIN-SUFFIX,dmm-extension.com
+DOMAIN-SUFFIX,dmm.co.jp
+DOMAIN-SUFFIX,dmm.com
+DOMAIN-SUFFIX,dmm.hk
+DOMAIN-SUFFIX,dmmapis.com
+DOMAIN-SUFFIX,dmmrex.com
+DOMAIN-SUFFIX,pics.dmm.co.jp
+DOMAIN-SUFFIX,special.dmm.co.jp
+
+# 爱壹帆
+DOMAIN,api.pingmeapp.net
+DOMAIN-SUFFIX,m10.iyf.tv
+
+# 影视娱乐
+DOMAIN-KEYWORD,mgstage.com
+DOMAIN-SUFFIX,1pondo.tv
+DOMAIN-SUFFIX,avbase.net
+DOMAIN-SUFFIX,aventertainments.com
+DOMAIN-SUFFIX,caribbeancom.com
+DOMAIN-SUFFIX,caribbeancompr.com
+DOMAIN-SUFFIX,fc2.com
+DOMAIN-SUFFIX,heydouga.com
+DOMAIN-SUFFIX,image.mgstage.com
+DOMAIN-SUFFIX,jav321.com
+DOMAIN-SUFFIX,javbus.com
+DOMAIN-SUFFIX,javfree.me
+DOMAIN-SUFFIX,javlibrary.com
+DOMAIN-SUFFIX,javten.com
+DOMAIN-SUFFIX,javtrailers.com
+DOMAIN-SUFFIX,mgstage.com
+DOMAIN-SUFFIX,tenco.cc
+DOMAIN-SUFFIX,theporndb.net
+DOMAIN-SUFFIX,tokyo-hot.com
+
+# 其他
+DOMAIN-SUFFIX,a2z.com
+DOMAIN-SUFFIX,acmvalidations.com
+DOMAIN-SUFFIX,aesworkshops.com
+DOMAIN-SUFFIX,akabeesoft2.com
+DOMAIN-SUFFIX,akabeesoft3.com
+DOMAIN-SUFFIX,akatsukiworks.com
+DOMAIN-SUFFIX,alicesoft.com
+DOMAIN-SUFFIX,amaaozn.com
+DOMAIN-SUFFIX,cdkworkshop.com
+DOMAIN-SUFFIX,cosmiccute.com
+DOMAIN-SUFFIX,gameon-masters.com
+DOMAIN-SUFFIX,hibiki-site.com
+DOMAIN-SUFFIX,minori.ph
+DOMAIN-SUFFIX,primeday.cn
+DOMAIN-SUFFIX,primeday.com.cn
+DOMAIN-SUFFIX,primeday.info
+DOMAIN-SUFFIX,seattlespheres.com
+DOMAIN-SUFFIX,wfm.com
+DOMAIN-SUFFIX,wheel-soft.com
+DOMAIN-SUFFIX,wholecitiesfoundation.org
+DOMAIN-SUFFIX,wholekidsfoundation.org
+DOMAIN-SUFFIX,wholeplanetfoundation.org
+DOMAIN-SUFFIX,xn--cckwcxetd
+DOMAIN-SUFFIX,xn--jlq480n2rg
+
+# IP 段
+IP-CIDR,125.6.189.7/32,no-resolve
 IP-CIDR,13.32.0.0/15,no-resolve
 IP-CIDR,13.35.0.0/17,no-resolve
 IP-CIDR,18.184.0.0/15,no-resolve
 IP-CIDR,18.194.0.0/15,no-resolve
 IP-CIDR,18.208.0.0/13,no-resolve
 IP-CIDR,18.232.0.0/14,no-resolve
+IP-CIDR,203.104.209.7/32,no-resolve
 IP-CIDR,52.200.0.0/13,no-resolve
 IP-CIDR,52.58.0.0/15,no-resolve
 IP-CIDR,52.74.0.0/16,no-resolve
@@ -266,4 +263,6 @@ IP-CIDR,54.156.0.0/14,no-resolve
 IP-CIDR,54.226.0.0/15,no-resolve
 IP-CIDR,54.230.156.0/22,no-resolve
 IP-CIDR,54.93.0.0/16,no-resolve
+
+# 进程
 PROCESS-NAME,com.amazon.avod.thirdpartyclient
