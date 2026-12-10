@@ -1,19 +1,7 @@
-# ===================================================================================================
-#  🇹🇼 台湾代理分流 (Taiwan Proxy Rules)
-# ===================================================================================================
-#  源地址   : https://raw.githubusercontent.com/Yuehuaer/Yuen/refs/heads/main/List/AA-TwDaili.list
-#
-#  [ Git 加速订阅链接 ]
-#  [>] 加速镜像 01: https://gh-proxy.com/https://raw.githubusercontent.com/Yuehuaer/Yuen/refs/heads/main/List/AA-TwDaili.list
-#  [>] 加速镜像 02: https://gh.catmak.name/https://raw.githubusercontent.com/Yuehuaer/Yuen/refs/heads/main/List/AA-TwDaili.list
-# ===================================================================================================
-#
-#  更新日期 : 2026-04-02
-# ===================================================================================================
+# 台湾代理分流
+# 源地址: https://raw.githubusercontent.com/Yuehuaer/Yuen/refs/heads/main/List/AA-TwDaili.list
+# 加速镜像: https://gh-proxy.com/https://raw.githubusercontent.com/Yuehuaer/Yuen/refs/heads/main/List/AA-TwDaili.list
+# 更新日期: 2026-12-10
 
-DOMAIN,buondua.com
 DOMAIN-SUFFIX,buondua.com
 DOMAIN-SUFFIX,jable.tv
-
-
-
