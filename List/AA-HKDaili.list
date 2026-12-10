@@ -1,23 +1,8 @@
-# ===================================================================================================
-#  🇭🇰 香港代理分流 (Hong Kong Proxy Rules)
-# ===================================================================================================
-#  源地址   : https://raw.githubusercontent.com/Yuehuaer/Yuen/refs/heads/main/List/AA-HKDaili.list
-#
-#  [ Git 加速订阅链接 ]
-#  [>] 加速镜像 01: https://gh-proxy.com/https://raw.githubusercontent.com/Yuehuaer/Yuen/refs/heads/main/List/AA-HKDaili.list
-#  [>] 加速镜像 02: https://gh.catmak.name/https://raw.githubusercontent.com/Yuehuaer/Yuen/refs/heads/main/List/AA-HKDaili.list
-# ===================================================================================================
-#
-#  更新日期 : 2026-04-02
-# ===================================================================================================
+# 香港代理分流
+# 源地址: https://raw.githubusercontent.com/Yuehuaer/Yuen/refs/heads/main/List/AA-HKDaili.list
+# 加速镜像: https://gh-proxy.com/https://raw.githubusercontent.com/Yuehuaer/Yuen/refs/heads/main/List/AA-HKDaili.list
+# 更新日期: 2026-12-10
 
-
-# 动漫网站
-DOMAIN-SUFFIX,hanime1.me
- 
-DOMAIN-SUFFIX,javdb.com
 DOMAIN-SUFFIX,c0.jdbstatic.com
-DOMAIN,c0.jdbstatic.com
-
-
-
+DOMAIN-SUFFIX,hanime1.me
+DOMAIN-SUFFIX,javdb.com
