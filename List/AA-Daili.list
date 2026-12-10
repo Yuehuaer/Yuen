@@ -4,18 +4,8 @@
 # 更新日期: 2026-12-10
 
 # 自有服务
-DOMAIN,3axu.229830.xyz
-DOMAIN,3x.229830.xyz
-DOMAIN,bark.229830.xyz
-DOMAIN,bark.kechox.xyz
 DOMAIN-SUFFIX,bark.yuehuakq.workers.dev
-DOMAIN,hou.229830.xyz
-DOMAIN,hou.kechox.xyz
-DOMAIN,hub.229830.xyz
-DOMAIN,hub.kechox.xyz
 DOMAIN-SUFFIX,img-tgbed.pages.dev
-DOMAIN,img.229830.xyz
-DOMAIN,img.kechox.xyz
 
 # Muse / Meta
 DOMAIN-SUFFIX,atmeta.com

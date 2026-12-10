@@ -1,104 +1,87 @@
-# ===================================================================================================
-#  🎯 直连规则 (Direct Rules)
-# ===================================================================================================
-#  源地址   : https://raw.githubusercontent.com/Yuehuaer/Yuen/refs/heads/main/List/AA-Zhilian.list
-#
-#  [ Git 加速订阅链接 ]
-#  [>] 加速镜像 01: https://gh-proxy.com/https://raw.githubusercontent.com/Yuehuaer/Yuen/refs/heads/main/List/AA-Zhilian.list
-#  [>] 加速镜像 02: https://gh.catmak.name/https://raw.githubusercontent.com/Yuehuaer/Yuen/refs/heads/main/List/AA-Zhilian.list
-# ===================================================================================================
-#
-#  更新日期 : 2026-08-12
-# ===================================================================================================
+# 直连分流
+# 源地址: https://raw.githubusercontent.com/Yuehuaer/Yuen/refs/heads/main/List/AA-Zhilian.list
+# 加速镜像: https://gh-proxy.com/https://raw.githubusercontent.com/Yuehuaer/Yuen/refs/heads/main/List/AA-Zhilian.list
+# 更新日期: 2026-12-10
 
 # 服务器
-DOMAIN,38.47.117.135
-DOMAIN,3xu.229830.xyz
-DOMAIN,229830.xyz
 DOMAIN-SUFFIX,229830.xyz
+DOMAIN-SUFFIX,kechox.com
+DOMAIN-SUFFIX,kechox.xyz
+IP-CIDR,38.47.117.135/32
 
 # 最美壁纸
 DOMAIN-SUFFIX,fzxhmy.com
 DOMAIN-SUFFIX,p1-bos.fzxhmy.com
 
 # 游戏网站
-DOMAIN-SUFFIX,koyso.com
 DOMAIN,koyso.to
 DOMAIN-KEYWORD,koyso
+DOMAIN-SUFFIX,koyso.com
 DOMAIN-SUFFIX,playzip.com
 
-# 影视emby
 # 乐蛙Emby
 DOMAIN,emby.taotu.ink
+
 # LogVar弹幕API
-DOMAIN,dm.ljiaovm.com
-DOMAIN,emos.lol
-DOMAIN,dm.ljiaovm.com 
-DOMAIN,209.146.116.89
-DOMAIN,shicheng.wang
-DOMAIN,link00.okemby.org
-DOMAIN,emby.dnscf.dpdns.org
-DOMAIN,owntv.ckbc.ac.cn
-DOMAIN,38.255.16.237
-DOMAIN,ownultra.ckbc.ac.cn
-DOMAIN,dym7.cdn.feimu.tv
-DOMAIN,feimu.tv
-DOMAIN,messagepush.luckfast.com
-DOMAIN,117.185.242.18
-DOMAIN,my.microsoftpersonalcontent.com
-DOMAIN,hcz-member.pingan.com.cn
-DOMAIN-SUFFIX,data.zlketang.com
 DOMAIN,app.zlketang.com
-DOMAIN,119.29.29.98
-DOMAIN,m.bmhyk.vip
-DOMAIN,154.12.35.2
+DOMAIN,dm.ljiaovm.com
+DOMAIN,dym7.cdn.feimu.tv
+DOMAIN,emby.dnscf.dpdns.org
+DOMAIN,emos.lol
+DOMAIN,feimu.tv
 DOMAIN,file.picix.us
-
-
+DOMAIN,hcz-member.pingan.com.cn
+DOMAIN,link00.okemby.org
+DOMAIN,m.bmhyk.vip
+DOMAIN,messagepush.luckfast.com
+DOMAIN,my.microsoftpersonalcontent.com
+DOMAIN,owntv.ckbc.ac.cn
+DOMAIN,ownultra.ckbc.ac.cn
+DOMAIN,shicheng.wang
+DOMAIN-SUFFIX,data.zlketang.com
+IP-CIDR,117.185.242.18/32
+IP-CIDR,119.29.29.98/32
+IP-CIDR,154.12.35.2/32
+IP-CIDR,209.146.116.89/32
+IP-CIDR,38.255.16.237/32
 
 # HGemby
-DOMAIN,hgemby.qzz.io
-DOMAIN,dpdns.org
 DOMAIN,111660.xyz
-DOMAIN-SUFFIX,qzz.io
 DOMAIN,111848.xyz
+DOMAIN,dpdns.org
+DOMAIN-SUFFIX,qzz.io
 DOMAIN-SUFFIX,帝acg.xyz
-
-# 自有域名
-DOMAIN,yue.yuehua.site
-
 
 # 脚本
 DOMAIN-SUFFIX, gotab.cn
 DOMAIN-SUFFIX, ptyqm.com
 DOMAIN-SUFFIX, szft.gov.cn
 
-
 # 樱花动漫网
-DOMAIN-SUFFIX,skr.skr2.cc
 DOMAIN-SUFFIX,skr.cc
-DOMAIN,www.skr2.cc
+DOMAIN-SUFFIX,skr.skr2.cc
 DOMAIN-SUFFIX,skr2.cc
 
-#Bark通知
+# Bark通知
 DOMAIN,api.day.app
 
 # PT时间
 DOMAIN,pttime.org
+
 # 肉丝
-DOMAIN,rousi.zip
 DOMAIN-SUFFIX,rousi.zip
+
 # 憨憨
 DOMAIN-SUFFIX,hhanclub.top
+
 # 猪猪
 DOMAIN-SUFFIX,piggo.me
 
 # 苹果
-DOMAIN-SUFFIX,itunes.apple.com
-DOMAIN-SUFFIX,apps.apple.com
-DOMAIN-SUFFIX,mzstatic.com
-DOMAIN,itunes.apple.com
 DOMAIN,ppa.apple.com
+DOMAIN-SUFFIX,apps.apple.com
+DOMAIN-SUFFIX,itunes.apple.com
+DOMAIN-SUFFIX,mzstatic.com
 
 # 98
 DOMAIN-SUFFIX,gjim.jwcop.net
@@ -119,11 +102,11 @@ DOMAIN-SUFFIX,snssdk.com
 DOMAIN-SUFFIX,toutiao.com
 
 # 小红书
+DOMAIN-SUFFIX,edith.xiaohongshu.com
 DOMAIN-SUFFIX,fengkongcloud.com
 DOMAIN-SUFFIX,xhscdn.com
 DOMAIN-SUFFIX,xhscdn.net
 DOMAIN-SUFFIX,xiaohongshu.com
-DOMAIN-SUFFIX,edith.xiaohongshu.com
 
 # bilibili
 DOMAIN,0gr4uqmtt8y41hcjsgrzdrc31.ourdvsss.com
