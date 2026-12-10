@@ -1,3 +1,4 @@
+successfully downloaded text file (SHA: 0dd643e13f4986c1131fbbba3ab778059e9a0708)
 # ===================================================================================================
 #  🇯🇵 日本代理分流 (Japan Proxy Rules)
 # ===================================================================================================
@@ -20,7 +21,6 @@ DOMAIN-SUFFIX,m10.iyf.tv
 # DMM-18
 DOMAIN-SUFFIX,pics.dmm.co.jp
 DOMAIN-SUFFIX,image.mgstage.com
-DOMAIN-SUFFIX,c0.jdbstatic.com
 DOMAIN-SUFFIX,akabeesoft2.com
 DOMAIN-SUFFIX,akabeesoft3.com
 DOMAIN-SUFFIX,akatsukiworks.com

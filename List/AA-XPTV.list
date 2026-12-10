@@ -1,3 +1,4 @@
+successfully downloaded text file (SHA: c58a1e133c97287fd6cc98d87e4f6e5e5301e3a2)
 # ===================================================================================================
 #  📺 XPTV 分流 (XPTV Proxy Rules)
 # ===================================================================================================
@@ -68,10 +69,7 @@ DOMAIN,woog.nxog.eu.org
 DOMAIN,yunpan8.cc
 
 # nmlive相关
-DOMAIN-SUFFIX,bilivideo.com
 DOMAIN,slink.ltd
-DOMAIN-SUFFIX,douyincdn.com
-DOMAIN-SUFFIX,douyinpic.com
 DOMAIN-SUFFIX,douyucdn.cn
 DOMAIN-SUFFIX,douyucdn2.cn
 DOMAIN-SUFFIX,huya.com
@@ -101,11 +99,9 @@ DOMAIN-SUFFIX,fanchenstatic.com
 DOMAIN,i0.hdslb.com
 DOMAIN-SUFFIX,bsgslb.cn
 DOMAIN-SUFFIX,bytetos.com
-DOMAIN-SUFFIX,douyinvod.com
 DOMAIN-SUFFIX,byteimg.com
 IP-CIDR,110.41.171.181/32,no-resolve
 IP-CIDR,49.235.143.104/32,no-resolve
-DOMAIN-SUFFIX,xhscdn.com
 DOMAIN-SUFFIX,bdxiguastatic.com
 DOMAIN-SUFFIX,zshtys888.com
 

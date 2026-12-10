@@ -1,3 +1,4 @@
+successfully downloaded text file (SHA: 479a2c825ac16ae49187f40706189205a0a7ed4f)
 # ===================================================================================================
 #  🌐 强制代理列表 - 个人收集 (Global Proxy Rules)
 # ===================================================================================================
@@ -27,7 +28,6 @@ DOMAIN,hou.229830.xyz
 DOMAIN,hou.kechox.xyz
 DOMAIN,3x.229830.xyz
 DOMAIN,3axu.229830.xyz
-DOMAIN,3xu.229830.xyz
 
 # muse ----------------
 DOMAIN-SUFFIX,meta.com
@@ -39,8 +39,6 @@ DOMAIN-SUFFIX,metaaiusercontent.com
 DOMAIN-SUFFIX,atmeta.com
 
 # bytmuse -------------
-DOMAIN-SUFFIX,c0.jdbstatic.com
-DOMAIN-SUFFIX,avbase.net
 DOMAIN,avbase.net
 
 # one
@@ -52,7 +50,6 @@ DOMAIN,kelee.one
 DOMAIN,xiuren.com
 DOMAIN,pixiv.net
 DOMAIN,gateway.icloud.com.cn
-DOMAIN-SUFFIX,javdb.com
 # 脚本 
 
 DOMAIN-SUFFIX,4khd.com
@@ -127,7 +124,6 @@ DOMAIN,console.lyrebirdemby.com
 DOMAIN-SUFFIX,bark.yuehuakq.workers.dev
 
 # buondua
-DOMAIN-SUFFIX,buondua.com
 
 #七尺宇
 DOMAIN-SUFFIX,qichiyu.com
