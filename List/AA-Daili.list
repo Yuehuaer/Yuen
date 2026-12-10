@@ -29,6 +29,16 @@ DOMAIN,3x.229830.xyz
 DOMAIN,3axu.229830.xyz
 DOMAIN,3xu.229830.xyz
 
+# muse
+
+DOMAIN-SUFFIX,meta.com
+DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,metaaivm.com
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,llama.com
+DOMAIN-SUFFIX,metaaiusercontent.com
+DOMAIN-SUFFIX,atmeta.com
+
 # bytmuse
 DOMAIN-SUFFIX,c0.jdbstatic.com
 DOMAIN-SUFFIX,avbase.net
