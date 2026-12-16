@@ -1,7 +1,7 @@
 # 强制代理列表 - 个人收集
 # 源地址: https://raw.githubusercontent.com/Yuehuaer/Yuen/refs/heads/main/List/AA-Daili.list
 # 加速镜像: https://gh-proxy.com/https://raw.githubusercontent.com/Yuehuaer/Yuen/refs/heads/main/List/AA-Daili.list
-# 更新日期: 2026-12-10
+# 更新日期: 2026-12-16
 
 # 自有服务
 DOMAIN-SUFFIX,bark.yuehuakq.workers.dev
@@ -21,6 +21,9 @@ DOMAIN-SUFFIX,api.einhn4.com
 DOMAIN-SUFFIX,tp1201jm.hj2061.com
 
 # 常用网站
+DOMAIN-SUFFIX,v2ex.com
+DOMAIN,chromewebstore.google.com
+DOMAIN,lh3.googleusercontent.com
 DOMAIN,console.lyrebirdemby.com
 DOMAIN,gateway.icloud.com.cn
 DOMAIN,kelee.one
@@ -32,6 +35,8 @@ DOMAIN,sting.deng.lat
 DOMAIN-SUFFIX,tgbot.lyrebirdemby.com
 
 # 开发与工具
+DOMAIN,cdn.jsdelivr.net
+DOMAIN,fastly.jsdelivr.net
 DOMAIN-SUFFIX,docker.com
 DOMAIN-SUFFIX,github.com
 DOMAIN-SUFFIX,githubusercontent.com
@@ -43,6 +48,15 @@ DOMAIN-SUFFIX,wsrv.nl
 DOMAIN-SUFFIX,xxapi.cn
 
 # 脚本与接口
+DOMAIN-SUFFIX,2468c.com
+DOMAIN-SUFFIX,iosyc.com
+DOMAIN,api.txqq.pro
+DOMAIN,api.wetalkapp.com
+DOMAIN,send.meowpush.com
+DOMAIN-SUFFIX,glados.network
+DOMAIN-SUFFIX,railgun.info
+DOMAIN-SUFFIX,glados.vip
+DOMAIN-SUFFIX,glados-facility.com
 DOMAIN-SUFFIX,16k.club
 DOMAIN-SUFFIX,1st.moe
 DOMAIN-SUFFIX,3650000.xyz
@@ -57,6 +71,8 @@ DOMAIN-SUFFIX,wzrqxio.com
 DOMAIN-SUFFIX,youfreex.com
 
 # 图片与媒体
+DOMAIN,external-content.duckduckgo.com
+DOMAIN,www.loliapi.com
 DOMAIN-SUFFIX,lolicon.app
 DOMAIN-SUFFIX,lolimi.cn
 DOMAIN-SUFFIX,nekos.best
