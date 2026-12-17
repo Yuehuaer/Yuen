@@ -238,3 +238,8 @@ PROCESS-NAME,com.bilibili.comic
 PROCESS-NAME,com.bilibili.comic.intl
 PROCESS-NAME,tv.danmaku.bili
 PROCESS-NAME,tv.danmaku.bilibilihd
+
+# 股票监控（国内行情接口直连，境外 IP 会被东方财富拒）
+DOMAIN-SUFFIX,eastmoney.com
+DOMAIN,qt.gtimg.cn
+DOMAIN-SUFFIX,pushgo.cn
