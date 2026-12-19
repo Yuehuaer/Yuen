@@ -16,6 +16,12 @@ DOMAIN-SUFFIX,metaaiusercontent.com
 DOMAIN-SUFFIX,metaaivm.com
 DOMAIN-SUFFIX,muse.ai
 
+# Cue / Manus
+DOMAIN-SUFFIX,cue.im
+DOMAIN-SUFFIX,manus.im
+DOMAIN-SUFFIX,manus.ai
+DOMAIN-SUFFIX,manus.space
+
 # ONE
 DOMAIN-SUFFIX,api.einhn4.com
 DOMAIN-SUFFIX,tp1201jm.hj2061.com
