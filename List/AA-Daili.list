@@ -1,7 +1,7 @@
 # 强制代理列表 - 个人收集
 # 源地址: https://raw.githubusercontent.com/Yuehuaer/Yuen/refs/heads/main/List/AA-Daili.list
 # 加速镜像: https://gh-proxy.com/https://raw.githubusercontent.com/Yuehuaer/Yuen/refs/heads/main/List/AA-Daili.list
-# 更新日期: 2026-12-16
+# 更新日期: 2026-12-21
 
 # 自有服务
 DOMAIN-SUFFIX,bark.yuehuakq.workers.dev
@@ -35,7 +35,8 @@ DOMAIN,gateway.icloud.com.cn
 DOMAIN,kelee.one
 DOMAIN-SUFFIX,linux.do
 DOMAIN-SUFFIX,minepi.com
-DOMAIN,pixiv.net
+DOMAIN-SUFFIX,pixiv.net
+DOMAIN-SUFFIX,pximg.net
 DOMAIN-SUFFIX,qichiyu.com
 DOMAIN,sting.deng.lat
 DOMAIN-SUFFIX,tgbot.lyrebirdemby.com
@@ -88,11 +89,13 @@ DOMAIN-SUFFIX,waifu.im
 # 影视娱乐
 DOMAIN-SUFFIX,4khd.com
 DOMAIN-SUFFIX,ahcdn.com
-DOMAIN,avbase.net
+DOMAIN-SUFFIX,c0.jdbstatic.com
 DOMAIN-SUFFIX,eporner.com
 DOMAIN-SUFFIX,fpvcdn.com
 DOMAIN-SUFFIX,fulitu.cc
+DOMAIN-SUFFIX,hanime1.me
 DOMAIN-SUFFIX,hentaiclub.net
+DOMAIN-SUFFIX,javdb.com
 DOMAIN-SUFFIX,javday.app
 DOMAIN-SUFFIX,missav.fans
 DOMAIN-SUFFIX,missav.media
